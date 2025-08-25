@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+
+{% block title %}About - Parkinson's AI{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="text-center mb-5">
+                <h1 class="fw-bold text-primary">
+                    <i class="fas fa-info-circle me-3"></i>
+                    About Parkinson's AI Analysis
+                </h1>
+                <p class="lead text-muted">Advanced AI-powered system for Parkinson's disease screening</p>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <i class="fas fa-brain me-2"></i>
+                        What is this system?
+                    </h5>
+                    <p class="card-text">
+                        Our AI-powered system uses advanced machine learning models to analyze voice recordings 
+                        and drawing patterns for potential signs of Parkinson's disease. The system employs 
+                        multiple modalities to provide comprehensive screening capabilities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h6 class="card-title text-primary">
+                                <i class="fas fa-microphone me-2"></i>
+                                Voice Analysis
+                            </h6>
+                            <p class="card-text small">
+                                Analyzes vocal patterns, speech characteristics, and voice tremor 
+                                using advanced audio processing and machine learning techniques.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h6 class="card-title text-success">
+                                <i class="fas fa-draw-polygon me-2"></i>
+                                Drawing Analysis
+                            </h6>
+                            <p class="card-text small">
+                                Examines spiral and wave drawings for motor symptoms, tremor patterns, 
+                                and handwriting characteristics using computer vision.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert alert-warning">
+                <h6><i class="fas fa-exclamation-triangle me-2"></i>Important Disclaimer</h6>
+                <p class="mb-0">
+                    This system is designed for screening purposes only and should not replace 
+                    professional medical diagnosis. Always consult with healthcare providers 
+                    for proper medical evaluation and diagnosis.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h6 class="card-title">
+                        <i class="fas fa-shield-alt me-2"></i>
+                        Privacy & Security
+                    </h6>
+                    <ul class="mb-0">
+                        <li>Your data is processed securely and not stored permanently</li>
+                        <li>All uploads are automatically deleted after analysis</li>
+                        <li>No personal information is collected or stored</li>
+                        <li>Analysis is performed locally on our secure servers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="{{ url_for('index') }}" class="btn btn-primary">
+                    <i class="fas fa-arrow-left me-2"></i>
+                    Back to Analysis
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
